@@ -1,0 +1,1 @@
+Used to redirect old pages to new pages.
