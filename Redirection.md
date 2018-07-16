@@ -1,1 +1,0 @@
-Plug in used to redirect pages from our old site to our new site.
